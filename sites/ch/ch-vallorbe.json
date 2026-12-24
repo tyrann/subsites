@@ -1,0 +1,23 @@
+{
+  "id": "ch-vallorbe",
+  "name": "Vallorbe",
+  "alt_names": [
+    "Source de l'Orbe",
+    "Grottes de Vallorbe"
+  ],
+  "location": {
+    "lat": 46.6981,
+    "lon": 6.3456
+  },
+  "country": "CH",
+  "region": "Jura vaudois",
+  "water": "cave",
+  "features": [
+    "cave"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Resurgence of the Orbe river at the foot of the cliff, Vallorbe caves; cave diving training required.",
+  "updated": "2026-12-24"
+}
