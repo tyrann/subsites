@@ -1,0 +1,16 @@
+{
+  "id": "fr-tougues",
+  "name": "Tougues",
+  "location": {
+    "lat": 46.323505,
+    "lon": 6.256113
+  },
+  "country": "FR",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "entry": [
+    "shore"
+  ],
+  "notes": "Entry from Tougues beach, Rue du Port, Chens-sur-Léman.",
+  "updated": "2026-12-24"
+}
