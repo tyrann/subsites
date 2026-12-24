@@ -1,0 +1,24 @@
+{
+  "id": "ch-st-prex-quai",
+  "name": "St-Prex Quai",
+  "alt_names": [
+    "Saint-Prex",
+    "St-Prex",
+    "Quai du Suchet"
+  ],
+  "location": {
+    "lat": 46.48075,
+    "lon": 6.46139
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "features": [
+    "wreck"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Entry from the quay next to the small car park and the toilets; small wrecks.",
+  "updated": "2026-12-24"
+}
