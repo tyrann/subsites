@@ -1,0 +1,23 @@
+{
+  "id": "fr-fontaine-saint-georges",
+  "name": "Fontaine Saint-Georges",
+  "alt_names": [
+    "Résurgence de Padirac",
+    "Saint-Georges"
+  ],
+  "location": {
+    "lat": 44.8893,
+    "lon": 1.61879
+  },
+  "country": "FR",
+  "region": "Lot, Dordogne valley",
+  "water": "cave",
+  "features": [
+    "cave"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Main resurgence of the Padirac underground river, hamlet of Saint-Georges, Montvalent; cave diving training required.",
+  "updated": "2026-12-24"
+}
