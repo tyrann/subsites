@@ -1,0 +1,22 @@
+{
+  "id": "fr-emergence-du-ressel",
+  "name": "Émergence du Ressel",
+  "alt_names": [
+    "Ressel"
+  ],
+  "location": {
+    "lat": 44.56188,
+    "lon": 1.77268
+  },
+  "country": "FR",
+  "region": "Lot, Célé valley",
+  "water": "cave",
+  "features": [
+    "cave"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Cave resurgence on the Célé river at Marcilhac-sur-Célé; cave diving training required.",
+  "updated": "2026-12-24"
+}
