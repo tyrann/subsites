@@ -1,0 +1,15 @@
+{
+  "id": "it-wreck-of-pomonte",
+  "name": "Wreck of Pomonte",
+  "location": {
+    "lat": 42.742949,
+    "lon": 10.115762
+  },
+  "country": "IT",
+  "region": "Elba",
+  "water": "sea",
+  "features": [
+    "wreck"
+  ],
+  "updated": "2026-12-24"
+}

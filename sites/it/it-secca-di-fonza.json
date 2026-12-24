@@ -1,0 +1,12 @@
+{
+  "id": "it-secca-di-fonza",
+  "name": "Secca Di Fonza",
+  "location": {
+    "lat": 42.733732,
+    "lon": 10.282354
+  },
+  "country": "IT",
+  "region": "Elba",
+  "water": "sea",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "ch-morges-piscine",
+  "name": "Morges Piscine",
+  "location": {
+    "lat": 46.503593,
+    "lon": 6.493291
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "updated": "2026-12-24"
+}

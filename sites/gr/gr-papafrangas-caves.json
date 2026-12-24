@@ -1,0 +1,15 @@
+{
+  "id": "gr-papafrangas-caves",
+  "name": "Papafrangas Caves",
+  "location": {
+    "lat": 36.754819,
+    "lon": 24.502789
+  },
+  "country": "GR",
+  "region": "Milos",
+  "water": "sea",
+  "features": [
+    "cave"
+  ],
+  "updated": "2026-12-24"
+}

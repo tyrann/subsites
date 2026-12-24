@@ -1,0 +1,12 @@
+{
+  "id": "ch-boudry-plage",
+  "name": "Boudry Plage",
+  "location": {
+    "lat": 46.949089,
+    "lon": 6.870927
+  },
+  "country": "CH",
+  "region": "Lake Neuchatel",
+  "water": "lake",
+  "updated": "2026-12-24"
+}

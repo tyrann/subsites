@@ -1,0 +1,12 @@
+{
+  "id": "it-capo-stella-elba",
+  "name": "Capo Stella Elba",
+  "location": {
+    "lat": 42.734993,
+    "lon": 10.32012
+  },
+  "country": "IT",
+  "region": "Elba",
+  "water": "sea",
+  "updated": "2026-12-24"
+}

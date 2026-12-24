@@ -1,0 +1,12 @@
+{
+  "id": "gr-milos-bay",
+  "name": "Milos Bay",
+  "location": {
+    "lat": 36.76262,
+    "lon": 24.527622
+  },
+  "country": "GR",
+  "region": "Milos",
+  "water": "sea",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "it-punta-di-fetovaia",
+  "name": "Punta Di Fetovaia",
+  "location": {
+    "lat": 42.724927,
+    "lon": 10.158257
+  },
+  "country": "IT",
+  "region": "Elba",
+  "water": "sea",
+  "updated": "2026-12-24"
+}

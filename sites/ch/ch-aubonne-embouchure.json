@@ -1,0 +1,12 @@
+{
+  "id": "ch-aubonne-embouchure",
+  "name": "Aubonne Embouchure",
+  "location": {
+    "lat": 46.461519,
+    "lon": 6.389706
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "updated": "2026-12-24"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ch-rosel-pourtour",
+  "name": "Rosel Pourtour",
+  "location": {
+    "lat": 46.127074,
+    "lon": 7.059895
+  },
+  "country": "CH",
+  "water": "lake",
+  "updated": "2026-12-24"
+}

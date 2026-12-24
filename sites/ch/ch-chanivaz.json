@@ -1,0 +1,12 @@
+{
+  "id": "ch-chanivaz",
+  "name": "Chanivaz",
+  "location": {
+    "lat": 46.460835,
+    "lon": 6.409344
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "updated": "2026-12-24"
+}

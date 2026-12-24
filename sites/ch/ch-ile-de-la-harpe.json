@@ -1,11 +1,18 @@
 {
   "id": "ch-ile-de-la-harpe",
   "name": "Île de la Harpe",
-  "alt_names": ["Ile de la Harpe"],
-  "location": { "lat": 46.45562, "lon": 6.339688 },
+  "alt_names": [
+    "Ile de la Harpe"
+  ],
+  "location": {
+    "lat": 46.45562,
+    "lon": 6.339688
+  },
   "country": "CH",
   "region": "Lake Geneva",
   "water": "lake",
-  "entry": ["shore"],
+  "entry": [
+    "shore"
+  ],
   "updated": "2026-12-24"
 }

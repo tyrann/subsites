@@ -1,0 +1,12 @@
+{
+  "id": "gr-ag-efstathios",
+  "name": "Ag. Efstathios",
+  "location": {
+    "lat": 36.774723,
+    "lon": 24.583274
+  },
+  "country": "GR",
+  "region": "Milos",
+  "water": "sea",
+  "updated": "2026-12-24"
+}
