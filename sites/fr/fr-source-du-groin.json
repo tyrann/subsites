@@ -1,0 +1,19 @@
+{
+  "id": "fr-source-du-groin",
+  "name": "Source du Groin",
+  "location": {
+    "lat": 45.89321,
+    "lon": 5.69062
+  },
+  "country": "FR",
+  "region": "Ain, Valromey",
+  "water": "cave",
+  "features": [
+    "cave"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Powerful intermittent resurgence near Artemare; strong flow after rain, often dry in summer. Cave diving training required.",
+  "updated": "2026-12-24"
+}
