@@ -1,0 +1,16 @@
+{
+  "id": "fr-ripaille",
+  "name": "Ripaille",
+  "location": {
+    "lat": 46.39312,
+    "lon": 6.48323
+  },
+  "country": "FR",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "entry": [
+    "boat"
+  ],
+  "notes": "Off the Ripaille estate shore near Thonon-les-Bains, 30-50 m from the shore, usually reached by boat. Approximate position, to be checked on site.",
+  "updated": "2026-12-24"
+}
