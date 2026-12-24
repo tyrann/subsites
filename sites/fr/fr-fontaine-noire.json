@@ -1,0 +1,22 @@
+{
+  "id": "fr-fontaine-noire",
+  "name": "Fontaine Noire",
+  "alt_names": [
+    "Font Noire"
+  ],
+  "location": {
+    "lat": 46.21541,
+    "lon": 5.44976
+  },
+  "country": "FR",
+  "region": "Ain valley",
+  "water": "cave",
+  "features": [
+    "cave"
+  ],
+  "entry": [
+    "shore"
+  ],
+  "notes": "Cave resurgence on the right bank of the Ain river near Corveissiat; cave diving training required.",
+  "updated": "2026-12-24"
+}
