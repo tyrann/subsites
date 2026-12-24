@@ -1,0 +1,19 @@
+{
+  "id": "ch-rivaz-gare",
+  "name": "Rivaz Gare",
+  "alt_names": [
+    "Rivaz"
+  ],
+  "location": {
+    "lat": 46.4742,
+    "lon": 6.78458
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "entry": [
+    "shore"
+  ],
+  "notes": "Small beach right in front of Rivaz railway station.",
+  "updated": "2026-12-24"
+}

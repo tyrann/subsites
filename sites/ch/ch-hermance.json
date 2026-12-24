@@ -1,0 +1,22 @@
+{
+  "id": "ch-hermance",
+  "name": "Hermance",
+  "alt_names": [
+    "Hermance Nord",
+    "Hermance nord",
+    "Hermance Sud",
+    "HermanceSud"
+  ],
+  "location": {
+    "lat": 46.30359,
+    "lon": 6.24091
+  },
+  "country": "CH",
+  "region": "Lake Geneva",
+  "water": "lake",
+  "entry": [
+    "shore"
+  ],
+  "notes": "Entry from Hermance beach.",
+  "updated": "2026-12-24"
+}

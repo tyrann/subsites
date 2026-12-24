@@ -1,0 +1,16 @@
+{
+  "id": "ch-vaumarcus",
+  "name": "Vaumarcus",
+  "location": {
+    "lat": 46.8773,
+    "lon": 6.7609
+  },
+  "country": "CH",
+  "region": "Lake Neuchatel",
+  "water": "quarry",
+  "entry": [
+    "shore"
+  ],
+  "notes": "Former gravel pit on the lake shore; entry near the car park.",
+  "updated": "2026-12-24"
+}
