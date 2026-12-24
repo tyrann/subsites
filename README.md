@@ -17,4 +17,4 @@ No personal data: no diver names, no private property access codes.
 
 ## License
 
-To be decided before the first public contributions.
+The data, the format and the tools are dedicated to the public domain under [CC0 1.0](LICENSE): anyone may copy, change and reuse them, including in commercial apps and in OpenStreetMap, without asking. By contributing you agree to release your contribution under CC0. Only add data you have the right to give away.
